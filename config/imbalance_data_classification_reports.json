@@ -1,0 +1,737 @@
+{
+    "Reweighting+Focus Loss": {
+        "Agriculture": {
+            "precision": 0.92,
+            "recall": 0.93,
+            "f1-score": 0.93,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.78,
+            "recall": 0.83,
+            "f1-score": 0.81,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.92,
+            "recall": 0.95,
+            "f1-score": 0.94,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.85,
+            "recall": 0.92,
+            "f1-score": 0.89,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.89,
+            "recall": 0.92,
+            "f1-score": 0.91,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.96,
+            "recall": 0.93,
+            "f1-score": 0.95,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.84,
+            "recall": 0.95,
+            "f1-score": 0.89,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.74,
+            "recall": 0.74,
+            "f1-score": 0.74,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.71,
+            "recall": 0.74,
+            "f1-score": 0.72,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.85,
+            "recall": 0.5,
+            "f1-score": 0.63,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 0.95,
+            "recall": 0.91,
+            "f1-score": 0.93,
+            "support": 23
+        },
+        "Port": {
+            "precision": 0.94,
+            "recall": 0.68,
+            "f1-score": 0.79,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.57,
+            "recall": 0.25,
+            "f1-score": 0.35,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.5,
+            "recall": 0.57,
+            "f1-score": 0.53,
+            "support": 7
+        },
+        "River": {
+            "precision": 0.25,
+            "recall": 0.08,
+            "f1-score": 0.12,
+            "support": 13
+        },
+        "accuracy": 0.86,
+        "macro avg": {
+            "precision": 0.78,
+            "recall": 0.73,
+            "f1-score": 0.74,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.85,
+            "recall": 0.86,
+            "f1-score": 0.85,
+            "support": 886
+        }
+    },
+    "Focus Loss": {
+        "Agriculture": {
+            "precision": 0.88,
+            "recall": 0.91,
+            "f1-score": 0.9,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.78,
+            "recall": 0.83,
+            "f1-score": 0.81,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.93,
+            "recall": 0.98,
+            "f1-score": 0.96,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.85,
+            "recall": 0.93,
+            "f1-score": 0.89,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.89,
+            "recall": 0.92,
+            "f1-score": 0.91,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.96,
+            "recall": 0.91,
+            "f1-score": 0.93,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.84,
+            "recall": 0.89,
+            "f1-score": 0.87,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.58,
+            "recall": 0.62,
+            "f1-score": 0.6,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.74,
+            "recall": 0.74,
+            "f1-score": 0.74,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.81,
+            "recall": 0.59,
+            "f1-score": 0.68,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 0.9,
+            "recall": 0.83,
+            "f1-score": 0.86,
+            "support": 23
+        },
+        "Port": {
+            "precision": 0.94,
+            "recall": 0.73,
+            "f1-score": 0.82,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.29,
+            "recall": 0.12,
+            "f1-score": 0.17,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.6,
+            "recall": 0.43,
+            "f1-score": 0.5,
+            "support": 7
+        },
+        "River": {
+            "precision": 1.0,
+            "recall": 0.08,
+            "f1-score": 0.14,
+            "support": 13
+        },
+        "accuracy": 0.85,
+        "macro avg": {
+            "precision": 0.8,
+            "recall": 0.7,
+            "f1-score": 0.72,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.84,
+            "recall": 0.85,
+            "f1-score": 0.84,
+            "support": 886
+        }
+    },
+    "Oversample": {
+        "Agriculture": {
+            "precision": 0.94,
+            "recall": 0.88,
+            "f1-score": 0.91,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1-score": 0.8,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.9,
+            "recall": 0.96,
+            "f1-score": 0.93,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.92,
+            "recall": 0.93,
+            "f1-score": 0.93,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.91,
+            "recall": 0.94,
+            "f1-score": 0.92,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.99,
+            "recall": 0.89,
+            "f1-score": 0.94,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.91,
+            "recall": 0.95,
+            "f1-score": 0.93,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.72,
+            "recall": 0.82,
+            "f1-score": 0.77,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.86,
+            "recall": 0.88,
+            "f1-score": 0.87,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.85,
+            "recall": 0.77,
+            "f1-score": 0.81,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 1.0,
+            "recall": 0.91,
+            "f1-score": 0.95,
+            "support": 23
+        },
+        "Port": {
+            "precision": 1.0,
+            "recall": 0.73,
+            "f1-score": 0.84,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.47,
+            "recall": 0.5,
+            "f1-score": 0.48,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.86,
+            "recall": 0.86,
+            "f1-score": 0.86,
+            "support": 7
+        },
+        "River": {
+            "precision": 0.37,
+            "recall": 0.54,
+            "f1-score": 0.44,
+            "support": 13
+        },
+        "accuracy": 0.88,
+        "macro avg": {
+            "precision": 0.83,
+            "recall": 0.82,
+            "f1-score": 0.83,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.88,
+            "recall": 0.88,
+            "f1-score": 0.88,
+            "support": 886
+        }
+    },
+    "Augmentation": {
+        "Agriculture": {
+            "precision": 0.67,
+            "recall": 0.97,
+            "f1-score": 0.79,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.68,
+            "recall": 0.72,
+            "f1-score": 0.7,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.91,
+            "recall": 0.78,
+            "f1-score": 0.84,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.74,
+            "recall": 0.9,
+            "f1-score": 0.81,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.79,
+            "recall": 0.97,
+            "f1-score": 0.87,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.91,
+            "recall": 0.92,
+            "f1-score": 0.91,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.8,
+            "recall": 0.89,
+            "f1-score": 0.84,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.55,
+            "recall": 0.85,
+            "f1-score": 0.67,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.5,
+            "recall": 0.03,
+            "f1-score": 0.06,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 1.0,
+            "recall": 0.04,
+            "f1-score": 0.08,
+            "support": 23
+        },
+        "Port": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7
+        },
+        "River": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13
+        },
+        "accuracy": 0.74,
+        "macro avg": {
+            "precision": 0.5,
+            "recall": 0.47,
+            "f1-score": 0.44,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.69,
+            "recall": 0.74,
+            "f1-score": 0.68,
+            "support": 886
+        }
+    },
+    "SMOTE": {
+        "Agriculture": {
+            "precision": 0.94,
+            "recall": 0.93,
+            "f1-score": 0.94,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.82,
+            "recall": 0.87,
+            "f1-score": 0.85,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.89,
+            "recall": 0.99,
+            "f1-score": 0.94,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.92,
+            "recall": 0.92,
+            "f1-score": 0.92,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.94,
+            "recall": 0.94,
+            "f1-score": 0.94,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.95,
+            "recall": 0.96,
+            "f1-score": 0.95,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.98,
+            "recall": 0.95,
+            "f1-score": 0.96,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.77,
+            "recall": 0.88,
+            "f1-score": 0.82,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.91,
+            "recall": 0.91,
+            "f1-score": 0.91,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.84,
+            "recall": 0.73,
+            "f1-score": 0.78,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 0.95,
+            "recall": 0.83,
+            "f1-score": 0.88,
+            "support": 23
+        },
+        "Port": {
+            "precision": 1.0,
+            "recall": 0.86,
+            "f1-score": 0.93,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.67,
+            "recall": 0.38,
+            "f1-score": 0.48,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.83,
+            "recall": 0.71,
+            "f1-score": 0.77,
+            "support": 7
+        },
+        "River": {
+            "precision": 0.71,
+            "recall": 0.38,
+            "f1-score": 0.5,
+            "support": 13
+        },
+        "accuracy": 0.9,
+        "macro avg": {
+            "precision": 0.87,
+            "recall": 0.82,
+            "f1-score": 0.84,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1-score": 0.9,
+            "support": 886
+        }
+    },
+    "Reweighting": {
+        "Agriculture": {
+            "precision": 0.95,
+            "recall": 0.84,
+            "f1-score": 0.89,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.85,
+            "recall": 0.71,
+            "f1-score": 0.78,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.93,
+            "recall": 0.97,
+            "f1-score": 0.95,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.9,
+            "recall": 0.92,
+            "f1-score": 0.91,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.92,
+            "recall": 0.91,
+            "f1-score": 0.92,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.93,
+            "recall": 0.93,
+            "f1-score": 0.93,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.91,
+            "recall": 0.91,
+            "f1-score": 0.91,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.61,
+            "recall": 0.59,
+            "f1-score": 0.6,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.88,
+            "recall": 0.88,
+            "f1-score": 0.88,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.61,
+            "recall": 0.77,
+            "f1-score": 0.68,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 0.9,
+            "recall": 0.83,
+            "f1-score": 0.86,
+            "support": 23
+        },
+        "Port": {
+            "precision": 0.91,
+            "recall": 0.91,
+            "f1-score": 0.91,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.33,
+            "recall": 0.44,
+            "f1-score": 0.38,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.42,
+            "recall": 0.71,
+            "f1-score": 0.53,
+            "support": 7
+        },
+        "River": {
+            "precision": 0.15,
+            "recall": 0.38,
+            "f1-score": 0.21,
+            "support": 13
+        },
+        "accuracy": 0.84,
+        "macro avg": {
+            "precision": 0.75,
+            "recall": 0.78,
+            "f1-score": 0.76,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.87,
+            "recall": 0.84,
+            "f1-score": 0.85,
+            "support": 886
+        }
+    },
+    "Raw": {
+        "Agriculture": {
+            "precision": 0.9,
+            "recall": 0.95,
+            "f1-score": 0.92,
+            "support": 160
+        },
+        "Airport": {
+            "precision": 0.73,
+            "recall": 0.82,
+            "f1-score": 0.77,
+            "support": 132
+        },
+        "Beach": {
+            "precision": 0.94,
+            "recall": 0.97,
+            "f1-score": 0.96,
+            "support": 110
+        },
+        "City": {
+            "precision": 0.82,
+            "recall": 0.92,
+            "f1-score": 0.86,
+            "support": 106
+        },
+        "Desert": {
+            "precision": 0.9,
+            "recall": 0.92,
+            "f1-score": 0.91,
+            "support": 78
+        },
+        "Forest": {
+            "precision": 0.95,
+            "recall": 0.95,
+            "f1-score": 0.95,
+            "support": 74
+        },
+        "Grassland": {
+            "precision": 0.85,
+            "recall": 0.91,
+            "f1-score": 0.88,
+            "support": 55
+        },
+        "Highway": {
+            "precision": 0.62,
+            "recall": 0.44,
+            "f1-score": 0.52,
+            "support": 34
+        },
+        "Lake": {
+            "precision": 0.84,
+            "recall": 0.76,
+            "f1-score": 0.8,
+            "support": 34
+        },
+        "Mountain": {
+            "precision": 0.65,
+            "recall": 0.5,
+            "f1-score": 0.56,
+            "support": 22
+        },
+        "Parking": {
+            "precision": 0.95,
+            "recall": 0.83,
+            "f1-score": 0.88,
+            "support": 23
+        },
+        "Port": {
+            "precision": 0.71,
+            "recall": 0.55,
+            "f1-score": 0.62,
+            "support": 22
+        },
+        "Railway": {
+            "precision": 0.12,
+            "recall": 0.06,
+            "f1-score": 0.08,
+            "support": 16
+        },
+        "Residential": {
+            "precision": 0.57,
+            "recall": 0.57,
+            "f1-score": 0.57,
+            "support": 7
+        },
+        "River": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13
+        },
+        "accuracy": 0.84,
+        "macro avg": {
+            "precision": 0.7,
+            "recall": 0.68,
+            "f1-score": 0.69,
+            "support": 886
+        },
+        "weighted avg": {
+            "precision": 0.82,
+            "recall": 0.84,
+            "f1-score": 0.83,
+            "support": 886
+        }
+    }
+}
